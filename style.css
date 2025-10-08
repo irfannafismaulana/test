@@ -1,0 +1,104 @@
+/* === Global Style === */
+body {
+  background-color: #FFEDF3; /* warna latar belakang lembut */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #0ABAB5;
+  margin: 0;
+  padding: 0;
+}
+
+/* === Container === */
+.container {
+  width: 85%;
+  max-width: 800px;
+  background-color: #f7faf9; /* warna mint muda */
+  margin: 40px auto;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(10, 186, 181, 0.25);
+}
+
+/* === Heading === */
+h1 {
+  text-align: center;
+  color: #0ABAB5;
+  border-bottom: 4px solid #56DFCF;
+  padding-bottom: 10px;
+}
+
+h2 {
+  color: #0ABAB5;
+  margin-top: 30px;
+}
+
+/* === Text === */
+p {
+  color: #004B47;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.highlight {
+  color: #056F6A;
+  font-weight: bold;
+}
+
+/* === Garis pembatas === */
+hr {
+  border: none;
+  border-top: 3px solid #56DFCF;
+  margin: 25px 0;
+}
+
+/* === Hobby Box (horizontal layout) === */
+.hobby-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  background-color: #56DFCF;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+  flex-wrap: wrap;
+}
+
+.hobby-item {
+  background-color: #0ABAB5;
+  color: white;
+  font-weight: bold;
+  padding: 15px 25px;
+  border-radius: 8px;
+  text-align: center;
+  min-width: 150px;
+  transition: 0.3s;
+}
+
+.hobby-item:hover {
+  background-color: #056F6A;
+  transform: scale(1.05);
+}
+
+/* === Soft Skill (vertical layout) === */
+.soft-skill-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.skill-box {
+  background-color: #56DFCF;
+  color: #004B47;
+  text-align: center;
+  font-weight: bold;
+  padding: 12px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(10, 186, 181, 0.3);
+  transition: 0.3s;
+}
+
+.skill-box:hover {
+  background-color: #0ABAB5;
+  color: #fff;
+  transform: scale(1.03);
+}
